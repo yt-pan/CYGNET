@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/cygnet_overview.png" alt="Overview of the CYGNET model" width="100%">
+  <img src="docs/cygnet_overview.png" alt="Overview of the CYGNET model" width="100%">
 </p>
 
 # CYGNET
